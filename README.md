@@ -1,5 +1,5 @@
 # 🚀 CollabSphere  
-## Smart AI-Powered Project Collaboration Platform
+## Smart Project Collaboration Platform
 
 ---
 
@@ -28,7 +28,7 @@ This makes team formation data-driven, transparent, and optimized for success.
 
 ---
 
-## 🔹 AI Matchmaking Engine
+## 🔹 Matchmaking Engine
 - Suggests developers based on skill gaps
 - Weighted compatibility scoring
 - Intelligent team recommendations
@@ -51,7 +51,7 @@ This makes team formation data-driven, transparent, and optimized for success.
 
 ---
 
-## 🔹 AI Compatibility Score (Bonus Feature)
+## 🔹  Compatibility Score (Bonus Feature)
 
 Every team member can view compatibility with collaborators.
 
